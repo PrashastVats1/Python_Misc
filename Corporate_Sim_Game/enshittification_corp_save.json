@@ -1,0 +1,75 @@
+{
+  "company_name": "Enshittification Industries",
+  "day": 1,
+  "quarter": 1,
+  "year": 2024,
+  "lawsuits": 0,
+  "enshittification_level": 4,
+  "platform_fees_collected": 1738,
+  "user_retention_rate": 88.33145125443464,
+  "premium_conversion_rate": 7.08623525503716,
+  "departments": {
+    "IT": {
+      "morale": 50,
+      "efficiency": 50,
+      "budget": 100000,
+      "subscription_tier": "Enterprise Basic",
+      "platform_fees": 0,
+      "feature_degradation_level": 0,
+      "employees": []
+    },
+    "HR": {
+      "morale": 50,
+      "efficiency": 50,
+      "budget": 100000,
+      "subscription_tier": "Enterprise Basic",
+      "platform_fees": 0,
+      "feature_degradation_level": 0,
+      "employees": []
+    },
+    "Marketing": {
+      "morale": 72.0,
+      "efficiency": 60.0,
+      "budget": 100000,
+      "subscription_tier": "Enterprise Basic",
+      "platform_fees": 4881,
+      "feature_degradation_level": 0,
+      "employees": [
+        {
+          "name": "Norman",
+          "role": "HR Representative",
+          "department": "Marketing",
+          "level": 1,
+          "stress": 10,
+          "salary": 30000,
+          "productivity": 50,
+          "achievements": [],
+          "days_worked": 0,
+          "burnout_count": 0,
+          "subscription_tier": "Basic Human",
+          "engagement_score": 100,
+          "premium_features_lost": 0,
+          "microtransaction_debt": 0
+        }
+      ]
+    },
+    "Finance": {
+      "morale": 50,
+      "efficiency": 50,
+      "budget": 100000,
+      "subscription_tier": "Enterprise Basic",
+      "platform_fees": 0,
+      "feature_degradation_level": 0,
+      "employees": []
+    },
+    "Operations": {
+      "morale": 50,
+      "efficiency": 50,
+      "budget": 100000,
+      "subscription_tier": "Enterprise Basic",
+      "platform_fees": 0,
+      "feature_degradation_level": 0,
+      "employees": []
+    }
+  }
+}

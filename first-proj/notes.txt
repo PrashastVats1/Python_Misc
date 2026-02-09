@@ -1,0 +1,2 @@
+Today I learned about file handling in Python.
+Appended another line.

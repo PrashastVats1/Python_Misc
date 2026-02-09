@@ -1,0 +1,52 @@
+{
+  "company_name": "Dystopian Corp",
+  "day": 4,
+  "quarter": 1,
+  "year": 2024,
+  "lawsuits": 0,
+  "departments": {
+    "IT": {
+      "morale": 0,
+      "efficiency": 0,
+      "budget": 100000,
+      "employees": []
+    },
+    "HR": {
+      "morale": 0,
+      "efficiency": 0,
+      "budget": 100000,
+      "employees": []
+    },
+    "Marketing": {
+      "morale": 0,
+      "efficiency": 0,
+      "budget": 100000,
+      "employees": []
+    },
+    "Finance": {
+      "morale": 62.0,
+      "efficiency": 38.0,
+      "budget": 100000,
+      "employees": [
+        {
+          "name": "Tyson",
+          "role": "Senior Manager",
+          "department": "Finance",
+          "level": 2,
+          "stress": 38,
+          "salary": 41494,
+          "productivity": 38,
+          "achievements": [],
+          "days_worked": 3,
+          "burnout_count": 0
+        }
+      ]
+    },
+    "Operations": {
+      "morale": 0,
+      "efficiency": 0,
+      "budget": 100000,
+      "employees": []
+    }
+  }
+}
